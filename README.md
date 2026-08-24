@@ -45,7 +45,7 @@
       <sup>Provides syntax highlighting and auto-completion for TP2, BAF, D and TRA file types in <a href="https://notepad-plus-plus.org/">Notepad++</a>.</sup>
     </td>
   </tr>
-  <!--<tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/InfinityTools/WeiDU-Context-Menu">"Install with WeiDU" Context Menu</a></h3>
       <sup>Adds a "Install with WeiDU" context menu entry to file managers (Windows, Linux).</sup>
@@ -53,7 +53,7 @@
     <td width="50%" valign="top">
       &nbsp;
     </td>
-  </tr>-->
+  </tr>
 </table>
 
 ## Utility Mods & Libraries
