@@ -220,18 +220,27 @@
       <sup>The Icewind Dale expansion "Trials of the Luremaster" made available to BG2:EE and EET.</sup>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Argent77/A7-Commoners">Uncommon Commoners</a></h3>
+      <sup>A mod for BG:EE, BG2:EE, EET, and IWD:EE that introduces the "Commoner" kit for the fighter, cleric, thief, and mage class.</sup>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Argent77/A7-WaresOfThePlanes">Wares of the Planes</a></h3>
       <sup>A mod for BG:EE, SoD, BG2:EE and EET that imports a large number of items from the Planescape universe to the Baldur's Gate series.</sup>
     </td>
+    <td width="50%" valign="top">
+      &nbsp;
+    </td>
   </tr>
-  <!--</tr>
+  <!--<tr>
     <td width="50%" valign="top">
       &nbsp;
     </td>
     <td width="50%" valign="top">
       &nbsp;
     </td>
-  <tr>-->
+  </tr>-->
 </table>
 
 <!--
